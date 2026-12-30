@@ -12,7 +12,7 @@ async function answers() {
     }));
     cursor = l.hasMore ? l.cursor : undefined;
   } while (cursor);
-  return out.sort((a, b) => a.at.localeCompare(b.at));
+  return out.filter(r => r.name !== '__test__').sort((a, b) => a.at.localeCompare(b.at));
 }
 
 export default async function handler(req, res) {
