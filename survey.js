@@ -5,7 +5,7 @@ export const QUESTIONS = [
   ['q4', 'When can you come?', 'Pick all that work', 4, ['Weekday morning', 'Weekday afternoon', 'Weekday evening', 'Saturday']],
   ['q5', 'How should chapters take part?', 'Pick 1', 1, ['Each chapter does its own', 'All chapters together', 'Some of both']],
   ['q6', 'Who should pick where we help?', 'Pick 1', 1, ['All members vote', 'Each chapter picks its own', 'A small team picks']],
-  ['q7', 'How do you want to pitch in?', 'Pick 1', 1, ['I will help lead', 'I will help plan', 'I will show up and work', 'I would rather just donate', 'Not sure yet']]
+  ['q7', 'Want to take on a role?', 'Pick 1', 1, ['Chapter captain', 'Help plan events', 'Just come help', 'I would rather just donate', 'Maybe later']]
 ];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
