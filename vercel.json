@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/:k","destination":"/api/board?k=:k"},{"source":"/:k/api","destination":"/api/board?k=:k&a=1"},{"source":"/:k/api/:id","destination":"/api/board?k=:k&a=1&id=:id"}]}
