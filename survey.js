@@ -5,7 +5,7 @@ export const QUESTIONS = [
   ['q4', 'When can you come?', 'Pick all that work', 4, ['Weekday morning', 'Weekday afternoon', 'Weekday evening', 'Saturday']],
   ['q5', 'How should chapters take part?', 'Pick 1', 1, ['Each chapter does its own', 'All chapters together', 'Some of both']],
   ['q6', 'Who should pick where we help?', 'Pick 1', 1, ['All members vote', 'Each chapter picks its own', 'A small team picks']],
-  ['q7', 'Will you help lead?', 'Pick 1', 1, ['Yes, I will lead', 'I will help plan', 'I will just show up', 'Not sure yet']]
+  ['q7', 'How do you want to pitch in?', 'Pick 1', 1, ['I will help lead', 'I will help plan', 'I will show up and work', 'I would rather just donate', 'Not sure yet']]
 ];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
@@ -20,7 +20,7 @@ export const SURVEY = `<section id="survey"><style>
 #survey .bar{display:flex;justify-content:space-between;gap:10px;font-size:15px;margin-top:4px}
 #survey meter{width:100%;height:10px}
 </style>
-<h2>Survey</h2><p class="sub">We want to help in person. No money raising. Tell us what you think.</p>
+<h2>Survey</h2><p class="sub">We mostly want to help in person. Tell us what you think.</p>
 <form id="sform"><div class="box"><label>Your name<input type="text" name="name" maxlength="80" required></label><label>Your chapter<input type="text" name="chapter" maxlength="80"></label></div>
 ${QUESTIONS.map(([id, q, hint, max, opts], i) => `<div class="box"><fieldset data-max="${max}"><legend>${i + 1}. ${esc(q)}</legend><small>${hint}</small>${opts.map(o => `<label class="o"><input type="${max === 1 ? 'radio' : 'checkbox'}" name="${id}" value="${esc(o)}">${esc(o)}</label>`).join('')}</fieldset></div>`).join('')}
 <div class="box"><label>Anything else? (ideas, other groups to help)<input type="text" name="other" maxlength="500"></label></div>
